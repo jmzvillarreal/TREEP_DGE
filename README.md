@@ -6,7 +6,7 @@ conda env create -f DGE.yml
 ```
 2️⃣ Activate and check hands-on session environment:
 ```bash
-conda activate RNAseq
+conda activate DGE
 conda list
 ```
 3️⃣ Open R console:
